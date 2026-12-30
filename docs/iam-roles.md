@@ -25,3 +25,5 @@
 IAM Access Analyzer could not be enabled because the account sits under an AWS Organizations service control policy (SCP) that explicitly denies it. This is documented rather than worked around.
 
 GuardDuty could not be enabled for the same reason: an organization-level SCP explicitly denies `guardduty:CreateDetector`.
+
+Security Hub could not be enabled: an organization-level SCP explicitly denies `securityhub:EnableSecurityHub`. 
